@@ -49,6 +49,9 @@
   "overrides": {
     "ws": "8.21.3",
     "@babel/runtime": "7.29.7",
-    "uuid": "11.1.1"
+    "uuid": "11.1.1",
+    "eslint": {
+      "file-entry-cache": "8.0.0"
+    }
   }
 }
